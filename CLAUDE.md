@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-This project is a Sanity v5 plugin, you can find their docs here:
+This project is a Sanity v6 and v7 plugin, you can find their docs here:
 
 https://www.sanity.io/docs/llms-full.txt
 

@@ -12,6 +12,7 @@ module.exports = [
     ignores: [
       'dist/**',
       '*.js',
+      '*.cjs',
       'commitlint.config.js',
       'lint-staged.config.js',
       'package.config.ts',

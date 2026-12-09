@@ -1,6 +1,6 @@
 # sanity-plugin-wistia-input
 
-> This is a **Sanity Studio v5** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 ## What is it?
 
